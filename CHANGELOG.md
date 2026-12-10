@@ -4,7 +4,17 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-18)
+## Unreleased (2026-12-10)
+
+<section class="bug-fixes">
+
+### Bug Fixes
+
+-   [`d8a4181`](https://github.com/stdlib-js/stdlib/commit/d8a41815f2e88097d4455bd8d11374ee87e6788a) - correct private member name `_sek` to `_sep` [(#12569)](https://github.com/stdlib-js/stdlib/pull/12569)
+
+</section>
+
+<!-- /.bug-fixes -->
 
 <section class="commits">
 
@@ -12,6 +22,7 @@
 
 <details>
 
+-   [`d8a4181`](https://github.com/stdlib-js/stdlib/commit/d8a41815f2e88097d4455bd8d11374ee87e6788a) - **fix:** correct private member name `_sek` to `_sep` [(#12569)](https://github.com/stdlib-js/stdlib/pull/12569) _(by Philipp Burckhardt, Athan Reines)_
 -   [`75a9f4d`](https://github.com/stdlib-js/stdlib/commit/75a9f4dfad0a296d9d57a475e683cf023d977151) - **bench:** refactor to use string interpolation in `@stdlib/random-streams` [(#11422)](https://github.com/stdlib-js/stdlib/pull/11422) _(by Karan Anand)_
 
 </details>
@@ -24,9 +35,11 @@
 
 ### Contributors
 
-A total of 1 person contributed to this release. Thank you to this contributor:
+A total of 3 people contributed to this release. Thank you to the following contributors:
 
+-   Athan Reines
 -   Karan Anand
+-   Philipp Burckhardt
 
 </section>
 
